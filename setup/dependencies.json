@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "arch": "win-x64",
+  "packages": [
+    {
+      "id": "node",
+      "name": "Node.js",
+      "version": "24.24.0",
+      "required": [
+        "node.exe"
+      ],
+      "items": [
+        {
+          "name": "node",
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+          "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+          "bytes": 37858374
+        }
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg + FFprobe",
+      "version": "9.1",
+      "required": [
+        "ffmpeg.exe",
+        "ffprobe.exe"
+      ],
+      "items": [
+        {
+          "name": "ffmpeg",
+          "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+          "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+          "bytes": 119467219
+        }
+      ]
+    },
+    {
+      "id": "ytdlp",
+      "name": "yt-dlp + EJS",
+      "version": "2026.12.12",
+      "required": [
+        "yt-dlp.exe"
+      ],
+      "items": [
+        {
+          "name": "ytdlp",
+          "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe",
+          "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+          "bytes": 23676803
+        }
+      ]
+    },
+    {
+      "id": "speech",
+      "name": "Python + SenseVoiceSmall",
+      "version": "3.14.11 / 2024-07-17",
+      "required": [
+        "py/python.exe",
+        "py/python314._pth",
+        "py/python314.dll",
+        "model/model.int8.onnx",
+        "model/tokens.txt",
+        "silero_vad.onnx",
+        "py/Lib/site-packages/sherpa_onnx/__init__.py",
+        "py/Lib/site-packages/numpy/__init__.py"
+      ],
+      "items": [
+        {
+          "name": "python",
+          "url": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-embed-amd64.zip",
+          "sha256": "52b9775fe08eb7344068fb2ea161482cd78fdccbbe921603271cd60aaaec5964",
+          "bytes": 12663205
+        },
+        {
+          "name": "numpy",
+          "url": "https://files.pythonhosted.org/packages/74/e2/494516771374b43060c1b778b371cba53d576abd3aee1275eecd73896e3b/numpy-2.5.5-cp314-cp314-win_amd64.whl",
+          "sha256": "20145b11776d2f7570cd61351b156a51d3a341822282095baa819d87272bc710",
+          "bytes": 12710543
+        },
+        {
+          "name": "sherpa",
+          "url": "https://files.pythonhosted.org/packages/f1/4c/fe3f65b1b81153c3d986c2216cb30830baa1a1ba23546282e54937b5f57b/sherpa_onnx-2.0.4-cp314-cp314-win_amd64.whl",
+          "sha256": "750c9ebaddfb3de27e27dd78385d8a0dea9f8c333f4678e8aa05f959150983f5",
+          "bytes": 2920803
+        },
+        {
+          "name": "core",
+          "url": "https://files.pythonhosted.org/packages/17/1c/c257f40d17c228c627961f7d65fbb2aa4397c7393cb6779b99eeb32f9947/sherpa_onnx_core-2.0.4-py3-none-win_amd64.whl",
+          "sha256": "c4ae7a06bedc35b52f1278c2dbddd5d33758ae0573a11357bcf87577c8502574",
+          "bytes": 18346926
+        },
+        {
+          "name": "model",
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+          "sha256": "7d1efa2138a65b0b488df37f8b89e3d91a60676e416f515b952358d83dfd347e",
+          "bytes": 163002883
+        },
+        {
+          "name": "vad",
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+          "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+          "bytes": 643854
+        }
+      ]
+    }
+  ]
+}

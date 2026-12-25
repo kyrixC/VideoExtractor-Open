@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视频提取器 · 开源版｜中文使用说明</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1b2e49;background:#f5f8fe;font:16px/1.65 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}header{background:#102347;color:white;border-bottom:4px solid #558eff}header>div,.layout{max-width:1150px;margin:auto;padding:40px 32px}header>div{padding-block:36px}h1{font-size:clamp(28px,5vw,43px);line-height:1.2;letter-spacing:-.03em;margin:9px 0 12px}header p{color:#dbe7ff;margin:0;max-width:70ch}header small,nav b{font-size:12px;letter-spacing:.115em;font-weight:700;text-transform:uppercase}header small{color:#9ec7ff}.layout{display:grid;grid-template-columns:238px minmax(0,1fr);gap:38px}nav{position:sticky;top:20px;align-self:start;font-size:14px;line-height:1.45}nav b{color:#49617f}nav ol{padding-left:1.55em;color:#58708c}nav li{margin:0 0 13px;padding-left:3px}nav a{text-decoration:none;color:#244467}a{color:#1550bb;text-underline-offset:3px}a:hover,a:focus-visible{text-decoration:underline;color:#103fc7}article{background:white;min-width:0;border:1px solid #dce5f3;border-radius:16px;padding:32px 38px;overflow-wrap:anywhere}h2{font-size:24px;line-height:1.25;letter-spacing:-.02em;margin:38px 0 15px;padding-top:30px;border-top:1px solid #dde6f4;scroll-margin-top:15px}h2:first-child{margin-top:0;padding-top:0;border:none}article li{padding-left:4px;margin-bottom:8px}article li::marker{font-weight:700;color:#215ac7}article ol,article ul{padding-left:1.35rem}code{font: .92em/1.65 Consolas,monospace;color:#13448f;background:#edf3ff;border-radius:4px;padding:2px 4px}pre{padding:16px 18px;overflow:auto;color:#e1edff;background:#12294a;border-radius:9px}pre code{color:inherit;background:none;padding:0}.table{overflow:auto}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}td,th{padding:11px 12px;border-bottom:1px solid #dfe7f4;text-align:left;vertical-align:top}th{font-size:14px;color:#164984;background:#ebf2ff}tr:nth-child(even){background:#f8faff}.note,.danger{background:#edf4ff;padding:14px 18px;border-left:4px solid #2668d7;border-radius:4px}.danger{background:#fff2e9;border-color:#b9491e}footer{font-size:14px;margin-top:30px}@media(max-width:840px){.layout{display:block;padding:18px 12px}header>div{padding:24px 18px}nav{position:static;padding:8px 12px}nav li{margin-bottom:6px}article{padding:22px 18px}table{min-width:500px}}@media print{header,body,article{background:white;color:black;padding:0;border:none}header>div,.layout{display:block;padding:0}header p,header small{color:black}nav,footer{display:none}body,td,th{font-size:10pt}h2{break-after:avoid;margin-top:15px;padding-top:12px;font-size:15pt}pre,tr,li,.danger,.note{break-inside:avoid}pre,code{background:#fff;color:#121212}.table{overflow:visible}table{min-width:0}a{color:inherit}}
+
+body{line-height:1.85}header h1{letter-spacing:0;font-size:clamp(26px,5vw,40px)}header p+p{margin-top:12px;color:#dbe7ff;font-size:16px}header p:nth-last-of-type(2){color:#bdcde5;font-size:14px}header p:last-of-type{color:#afd1ff;font-size:14px}header p:first-of-type{color:#fff;font-size:19px}
+h2{letter-spacing:0;line-height:1.45;font-size:23px}h3{margin:1.6em 0 .6em;color:#164993;font-size:18px}
+blockquote{margin:18px 0;padding:1px 18px;background:#f2f7ff;border-left:4px solid #3264d3;border-radius:4px}
+article p>strong:first-child{color:#153f88}nav li{line-height:1.7}header img{float:left;margin-right:14px;width:54px;height:54px}header p:first-of-type{clear:both;padding-top:6px}
+@media(max-width:540px){header img{width:34px;height:34px;margin-right:8px}table{min-width:0;font-size:13px}td,th{padding:8px 5px}td:last-child{white-space:nowrap}nav li{margin-bottom:4px}}
+@media print{table{min-width:0}header p+p{color:#234}pre{white-space:pre-wrap}}
+article a[href$=".png"]{display:block;margin:18px 0;cursor:zoom-in}article a[href$=".png"] img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #dbe5f6;box-shadow:0 5px 18px #152e5b0e}article p>em:only-child{font-size:14px;color:#576b87;font-style:normal}
+@media print{article a[href$=".png"] img{max-height:13cm;object-fit:contain;box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<header><div>
+<img src="assets/app.ico" alt="">
+<h1>视频提取器 · 开源版</h1>
+
+<p><strong>批量保存视频，把视频里说的话转成可复制的口播稿。</strong></p>
+<p>录完一条探店视频，想把它整理成图文笔记？点「本地转写」，选中成片，转写完成后就能预览、复制整段口播。语音识别在电脑上完成，装好模型后，断网也能用。</p>
+<p>整理线上素材时，可以一次粘贴多条抖音、小红书、哔哩哔哩（B 站）或 YouTube 分享链接。勾选「同时提取口播文案」，视频和文稿会保存在一起。只想下载视频，可以不装语音模型。</p>
+<p>仅限平台允许下载、且你有权保存的公开作品。部分链接可能因访问权限、网络环境或平台规则变化而无法下载。</p>
+<p><strong>Windows 10 / 11（64 位）</strong> · 默认简体中文 · 支持英文 · 六套配色 · <strong>作者 Kyrix启析</strong></p>
+
+</div></header><div class="layout"><nav aria-label="目录"><b>使用说明　/　1.0.0</b><ol>
+<li><a href="#section-1">先看你想做什么</a></li>
+<li><a href="#section-2">第一次用，先装好需要的功能</a></li>
+<li><a href="#section-5">常见问题</a></li>
+<li><a href="#manual">没有 AI 助手，怎么手动安装？</a></li>
+<li><a href="#repair">修复与卸载</a></li>
+<li><a href="#uninstall">彻底释放空间</a></li>
+<li><a href="#section-6">更多资料</a></li>
+</ol></nav><main><article>
+<p><a href="docs/screenshots/overview.png"><img src="docs/screenshots/overview.png" alt="批量下载主界面，任务队列中可查看视频、口播文案和保存位置" /></a></p>
+<p><em>点击截图可查看大图。图中的链接、任务结果和文稿均为演示数据，个人路径已隐藏。</em></p>
+<h2 id="section-1">先看你想做什么</h2>
+<ul>
+<li><strong>只下载视频</strong>　粘贴整段分享文字，点「开始下载」。一次可以粘贴多条，建议每行一条。</li>
+<li><strong>下载视频，顺便提取口播稿</strong>　先勾选「同时提取口播文案」，再点「开始下载」。视频和文稿会保存在一起。</li>
+<li><strong>视频已经在电脑里</strong>　点「本地转写」，选择视频或录音。完成后点任务旁的「文案」→「复制文案」。无需分享链接，也不用重新下载视频。</li>
+</ul>
+<blockquote>
+<p>比如你录了一段 <code>巷子里的手冲咖啡.mp4</code>，转写后会得到 <code>巷子里的手冲咖啡_口播.md</code>。用记事本就能打开，也可以在预览窗口点「复制文案」，把正文粘贴到剪辑软件或文档里。原视频留在原处。</p>
+</blockquote>
+<p><a href="docs/screenshots/transcript.png"><img src="docs/screenshots/transcript.png" alt="口播文案预览，右下角可复制整篇正文" /></a></p>
+<h2 id="section-2">第一次用，先装好需要的功能</h2>
+<h3 id="section-3">1. 下载哪一个文件？</h3>
+<p>选文件名以 <code>windows-x64.zip</code> 结尾的压缩包，例如 <code>VideoExtractor-Open-1.0.0-windows-x64.zip</code>。在 GitHub 上找发行包时，进入 <strong>Releases（版本发布）</strong>，展开 <strong>Assets（发布文件）</strong>。标有 <code>source</code> 或 <code>Source code</code> 的是源码，需要自行编译。</p>
+<p>右键点击压缩包，选择「全部解压」，再双击解压后文件夹里的 <strong><code>VideoExtractor.Open.exe</code></strong>。请保留同一文件夹里的其他文件。解压后双击 <code>使用说明.html</code> 也能离线查看这份说明。</p>
+<h3 id="section-4">2. 运行环境里勾哪几项？</h3>
+<p>点软件右下角的「运行环境」。第一次显示 <strong>0 / 4 已就绪</strong> 很正常。保留「基础下载（必需）」，再按用途选择。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>你想做什么</th>
+<th>还要勾选</th>
+<th style="text-align: right;">首次下载总量约</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>下载抖音、小红书视频</td>
+<td>不用再勾</td>
+<td style="text-align: right;">150 MiB</td>
+</tr>
+<tr>
+<td>下载四个平台的视频</td>
+<td>「YouTube 与 Bilibili」</td>
+<td style="text-align: right;">173 MiB</td>
+</tr>
+<tr>
+<td>把本地音视频、抖音或小红书视频转成文案</td>
+<td>「本地转写」</td>
+<td style="text-align: right;">351 MiB</td>
+</tr>
+<tr>
+<td>四个平台下载和本地转写都需要</td>
+<td>两项都勾</td>
+<td style="text-align: right;">373 MiB</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>只下载视频就不用装语音模型。</strong> 之后想加功能，再回到这里勾选即可。首次安装需要联网，完整安装建议预留 2 GB 空间，视频另计。</p>
+<h3 id="ai">3. 让 AI 帮你安装</h3>
+<p>下图以转写电脑里的视频为例。勾选「本地转写」，保留「基础下载（必需）」，再看右下角的「复制 Agent 指令」。</p>
+<p><a href="docs/screenshots/runtime.png"><img src="docs/screenshots/runtime.png" alt="运行环境页，已选基础下载和本地转写，首次安装预计下载约 351 MiB" /></a></p>
+<ol>
+<li>选好功能，点「复制 Agent 指令」。把指令粘贴给能在这台电脑上读文件、运行命令的 AI 助手并发送。只点复制不会开始安装。</li>
+<li>核对助手列出的下载来源、大小和安装位置，确认后再让它安装并验证。指令里有软件所在路径，发送前可以先检查一下。</li>
+<li>回到「运行环境」，点「重新检测」。所选功能显示已就绪就能用，<strong>不用凑齐 4 项</strong>。点「返回主页」开始处理视频。</li>
+</ol>
+<p>没有这类 AI 助手？可以按<a href="#manual">中文手动安装步骤</a>操作。装好后，日常下载和转写都可以直接在软件里完成。</p>
+<h2 id="section-5">常见问题</h2>
+<p class="qa"><strong>提取的是视频里说的话，还是发布时写的文案？</strong><br />
+提取的是第一条音轨里的人声。它不会读取帖子正文或识别画面上的文字。文稿保存为 Markdown（<code>.md</code>），不带字幕时间轴。人名、地名、同音字和断句建议再核对一遍。</p>
+<p><strong>下载的视频和文案去哪了？</strong><br />
+点「打开目录」查看。默认保存到软件文件夹里的 <code>Downloads</code>，勾选「按平台分文件夹」时再进入对应平台。也可以在处理前点「更改」，自己选保存位置。</p>
+<p><strong>粘贴了小红书图文链接，会直接下载图片吗？</strong><br />
+遇到图文，软件会逐条显示标题和图片数量。下面这个例子有 6 张图，点「下载 6 张图片」才会按顺序保存，点「跳过」就不下载这组图片。</p>
+<p><a href="docs/screenshots/images.png"><img src="docs/screenshots/images.png" alt="小红书图文确认窗口，可跳过或按顺序下载这组图片" /></a></p>
+<p><strong>本地视频要上传给 AI 吗？</strong><br />
+不用。语音模型装好后，断网也能转写本地文件。安装组件和下载网络视频需要联网。</p>
+<p><strong>视频下载了，文案没出来怎么办？</strong><br />
+先检查「运行环境」里的转写组件，再确认视频里有人声。可以点「本地转写」，直接选择已保存的视频重试。</p>
+<p><strong>为什么有些链接下载不了？</strong><br />
+可以先从原平台重新复制单条作品的公开分享链接。链接过期、网络不通、平台规则变化或需要登录验证，都可能导致失败。请遵守平台规则，只保存已获得授权的内容。</p>
+<p><strong>怎么释放模型和安装缓存占用的空间？</strong><br />
+等任务结束，点「运行环境」→「完整卸载」。核对路径后再点「确认永久删除」。这会永久删除 <code>.runtime</code> 里的组件、模型、缓存和备份，软件、设置与 <code>Downloads</code> 里的文件会保留。请勿把个人文件存进 <code>.runtime</code>。</p>
+<h2 id="manual">没有 AI 助手，怎么手动安装？</h2>
+<p>在文件资源管理器中打开解压后的文件夹，确认能看到 <code>VideoExtractor.Open.exe</code> 和 <code>setup</code>。点击窗口上方的地址栏，输入 <code>powershell</code>，按回车。接下来的命令都在这个窗口里运行，每次复制一行，按回车执行。</p>
+<p>如果你拿到的是源码包，先在包含 <code>setup</code> 的文件夹里运行 <code>.\setup\build.ps1</code>。Windows 发行包可以省略这一步。</p>
+<p>先按用途选一个代号。下面的命令以 <code>Speech</code> 为例，如果你只想下载抖音或小红书视频，把每行命令里的 <code>Speech</code> 换成 <code>Base</code> 即可。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>想用的功能</th>
+<th>命令里的代号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只下载抖音和小红书</td>
+<td><code>Base</code></td>
+</tr>
+<tr>
+<td>下载抖音、小红书、B 站和 YouTube</td>
+<td><code>Platforms</code></td>
+</tr>
+<tr>
+<td>基础下载和本地转写</td>
+<td><code>Speech</code></td>
+</tr>
+<tr>
+<td>全部功能</td>
+<td><code>All</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第一步，查看安装计划。</strong> 这两行只显示当前状态和计划下载的内容。</p>
+<pre><code class="language-powershell">.\setup\check-env.ps1 -Json
+.\setup\install.ps1 -Feature Speech
+</code></pre>
+<p><strong>第二步，确认安装并验证。</strong> 在计划中查看下载来源（source）、预计下载量（Approx. download）和安装目录（Destination）。同意后再运行下面两行，保持与第一步相同的代号。</p>
+<pre><code class="language-powershell">.\setup\install.ps1 -Feature Speech -Approve
+.\setup\verify.ps1 -Feature Speech
+</code></pre>
+<p><strong>第三步，回到软件。</strong> 验证成功后，进入「运行环境」，点「重新检测」。只装基础下载时，前两项显示「已就绪」就可以了。组件检查核对版本清单和安装记录，验证脚本还会试运行组件，语音检查使用一秒静音，不会上传文件。检测通过不代表每个网络平台或作品都允许下载。</p>
+<h2 id="repair">修复与卸载</h2>
+<ul>
+<li>安装器会复用通过 SHA-256 校验的缓存。加 <code>-Offline</code> 可禁止下载。校验失败应停止，先核对版本与来源。</li>
+<li>正常重跑会补齐缺失和修复损坏的组件。若运行异常但校验正常，可先预览 <code>.\setup\install.ps1 -Feature Speech -Repair</code>。确认后加 <code>-Approve</code>，会重装此方案的所有组件，包括基础项。操作前请等任务结束并关闭程序。</li>
+<li>先运行 <code>.\setup\uninstall.ps1 -Feature Speech</code> 预览，确认再加 <code>-Approve</code>。Platforms 和 Speech 分别只移出对应扩展，All 移出全部，原文件进入 .runtime\backups，缓存保留。不会删除下载内容、文案或偏好。</li>
+<li>更新时把新版本放进新目录，先验证通过，再决定旧版如何处理。不要覆盖其他版本的运行环境。</li>
+<li>如果脚本被系统策略阻止，先核实来源和签名，按所在组织的安全要求处理。不需要放宽系统执行策略。</li>
+<li>Windows 缺少运行库、网络中断、路径过长或磁盘空间不足时，先处理具体报错。下载、缓存和解压都会占用空间，完整安装建议预留 2 GB。</li>
+</ul>
+<h2 id="uninstall">彻底释放空间</h2>
+<p>关闭使用这套环境的其他窗口，等下载、安装和转写结束。打开「运行环境」→「完整卸载」。核对路径，点「取消」可以原样返回。「确认永久删除」会删除该版本整个 <code>.runtime</code>，包括模型、组件、缓存、安装临时目录和组件备份。保留程序本体、Downloads 和个人设置。不要将私人文件保存在 .runtime 中。</p>
+<p>也可以让本机 Agent 预览完整卸载。</p>
+<pre><code class="language-powershell">.\setup\uninstall.ps1 -Feature All -Purge
+</code></pre>
+<p>明确同意永久清理后，在上面的命令末尾加 <code>-Approve</code> 执行。卸载后使用 <code>.\setup\check-env.ps1</code> 检查，四项应全部显示 missing，且 .runtime 目录已移除。重新使用时可再次按需安装。</p>
+<p>如果仍有任务占用、存在目录链接、缺少安装标记或运行环境顶层有未知文件，程序会停止卸载。先核对文件归属和占用情况。若有文件被其他进程锁定，卸载可能只完成一部分，可关闭占用后重试。</p>
+<h2 id="section-6">更多资料</h2>
+<p><a href="#manual">中文安装、修复与卸载</a> · <a href="DISCLAIMER.md">使用须知</a> · <a href="CHANGELOG.md">版本记录</a> · <a href="USER_GUIDE.html">English</a></p>
+<h3 id="section-7">给开发者</h3>
+<p>Windows x64 需要 .NET Framework 4.8、Windows PowerShell 5.1 或 PowerShell 7，以及系统自带的 curl 和 tar。源码构建还需要 Framework64 编译器和 WPF 程序集。</p>
+<p>在项目根目录执行 <code>.\setup\build.ps1</code> 离线编译。按<a href="tests/README.md">测试说明</a>验证后，执行 <code>.\setup\package.ps1</code> 生成发行包及 SHA256SUMS。已有同名文件时，打包脚本会停止。</p>
+<p>自有源代码采用 <a href="LICENSE">GPL-3.0-only</a>。<a href="THIRD_PARTY_NOTICES.md">第三方程序与模型</a>按各自条款提供，按需另行下载。</p>
+
+<footer><a href="#top">返回顶部 ↑</a></footer></article></main></div></body></html>

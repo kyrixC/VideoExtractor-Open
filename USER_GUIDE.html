@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Video Extractor Open · User Guide</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1b2e49;background:#f5f8fe;font:16px/1.65 "Segoe UI",system-ui,sans-serif}header{background:#102347;color:white;border-bottom:4px solid #558eff}header>div,.layout{max-width:1150px;margin:auto;padding:40px 32px}header>div{padding-block:36px}h1{font-size:clamp(28px,5vw,43px);line-height:1.2;letter-spacing:-.03em;margin:9px 0 12px}header p{color:#dbe7ff;margin:0;max-width:70ch}header small,nav b{font-size:12px;letter-spacing:.115em;font-weight:700;text-transform:uppercase}header small{color:#9ec7ff}.layout{display:grid;grid-template-columns:238px minmax(0,1fr);gap:38px}nav{position:sticky;top:20px;align-self:start;font-size:14px;line-height:1.45}nav b{color:#49617f}nav ol{padding-left:1.55em;color:#58708c}nav li{margin:0 0 13px;padding-left:3px}nav a{text-decoration:none;color:#244467}a{color:#1550bb;text-underline-offset:3px}a:hover,a:focus-visible{text-decoration:underline;color:#103fc7}article{background:white;min-width:0;border:1px solid #dce5f3;border-radius:16px;padding:32px 38px;overflow-wrap:anywhere}h2{font-size:24px;line-height:1.25;letter-spacing:-.02em;margin:38px 0 15px;padding-top:30px;border-top:1px solid #dde6f4;scroll-margin-top:15px}h2:first-child{margin-top:0;padding-top:0;border:none}article li{padding-left:4px;margin-bottom:8px}article li::marker{font-weight:700;color:#215ac7}article ol,article ul{padding-left:1.35rem}code{font: .92em/1.65 Consolas,monospace;color:#13448f;background:#edf3ff;border-radius:4px;padding:2px 4px}pre{padding:16px 18px;overflow:auto;color:#e1edff;background:#12294a;border-radius:9px}pre code{color:inherit;background:none;padding:0}.table{overflow:auto}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}td,th{padding:11px 12px;border-bottom:1px solid #dfe7f4;text-align:left;vertical-align:top}th{font-size:14px;color:#164984;background:#ebf2ff}tr:nth-child(even){background:#f8faff}.note,.danger{background:#edf4ff;padding:14px 18px;border-left:4px solid #2668d7;border-radius:4px}.danger{background:#fff2e9;border-color:#b9491e}footer{font-size:14px;margin-top:30px}@media(max-width:840px){.layout{display:block;padding:18px 12px}header>div{padding:24px 18px}nav{position:static;padding:8px 12px}nav li{margin-bottom:6px}article{padding:22px 18px}table{min-width:500px}}@media print{header,body,article{background:white;color:black;padding:0;border:none}header>div,.layout{display:block;padding:0}header p,header small{color:black}nav,footer{display:none}body,td,th{font-size:10pt}h2{break-after:avoid;margin-top:15px;padding-top:12px;font-size:15pt}pre,tr,li,.danger,.note{break-inside:avoid}pre,code{background:#fff;color:#121212}.table{overflow:visible}table{min-width:0}a{color:inherit}}
+</style>
+</head>
+<body id="top">
+<header><div><small>User guide &nbsp; / &nbsp; Version 1.0.0 &nbsp; / &nbsp; Windows x64</small>
+<h1>Video Extractor Open</h1>
+<p>Save a video from a shared link or turn a local recording into a Markdown transcript. You can use the app without an AI agent after setup.</p></div></header>
+<div class="layout"><nav aria-label="Contents"><b>In this guide</b><ol>
+<li><a href="#first-launch">First launch</a></li>
+<li><a href="#choose-your-features">Choose your features</a></li>
+<li><a href="#install-with-a-local-ai-agent">Install with a local AI agent</a></li>
+<li><a href="#download-a-video">Download a video</a></li>
+<li><a href="#transcribe-a-local-recording">Transcribe a local recording</a></li>
+<li><a href="#find-your-files-and-protect-your-privacy">Find your files and protect your privacy</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
+<li><a href="#remove-the-runtime">Remove the runtime</a></li>
+<li><a href="#manual-setup-without-an-agent">Manual setup without an agent</a></li>
+</ol></nav><main><article>
+<h2 id="first-launch">First launch</h2>
+<ol>
+<li>Extract the entire <strong>Windows x64 ZIP</strong> into a folder you can write to, such as <code>C:\VideoExtractor</code>. Keep the app, <code>engine</code> and <code>setup</code> folders together.</li>
+<li>Open <code>VideoExtractor.Open.exe</code>. The first screen is in Simplified Chinese. Select <strong>English</strong> in the upper-right corner. The app remembers your language and color theme.</li>
+<li>Select <strong>Runtime</strong> in the lower-right corner. <strong>0 / 4 ready</strong> is normal on a new installation. You can open the app before installing any components.</li>
+</ol>
+<p><strong>Before you install</strong> — Use Windows 10 or 11 x64 with .NET Framework 4.8, Windows PowerShell 5.1 or PowerShell 7, and the Windows tools curl and tar. Allow about 2 GB of free space for a full setup, plus space for your media. The first installation needs internet access unless you already have a verified local cache.</p>
+<h2 id="choose-your-features">Choose your features</h2>
+<p>Leave <strong>Base (required)</strong> checked. Add only the features you plan to use. These estimates cover a fresh download, including Base.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>What you want to do</th>
+<th>Extra boxes to check</th>
+<th>Profile</th>
+<th style="text-align: right;">Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Save Douyin or Xiaohongshu videos</td>
+<td>None</td>
+<td>Base</td>
+<td style="text-align: right;">150 MiB</td>
+</tr>
+<tr>
+<td>Download from all four platforms</td>
+<td>YouTube and Bilibili</td>
+<td>Platforms</td>
+<td style="text-align: right;">173 MiB</td>
+</tr>
+<tr>
+<td>Transcribe local recordings or videos from the two base platforms</td>
+<td>Local transcription</td>
+<td>Speech</td>
+<td style="text-align: right;">351 MiB</td>
+</tr>
+<tr>
+<td>Download from all four platforms and transcribe</td>
+<td>Both boxes</td>
+<td>All</td>
+<td style="text-align: right;">373 MiB</td>
+</tr>
+</tbody>
+</table></div>
+<p>Base installs Node.js, FFmpeg and FFprobe. The platform extension adds yt-dlp. Local transcription adds a private Python runtime, NumPy, sherpa-onnx, SenseVoiceSmall and Silero VAD. You can add either extension later.</p>
+<p class="note"><strong>Example</strong> — If you only need a transcript of a meeting saved on your PC, select <strong>Local transcription</strong> and leave <strong>YouTube and Bilibili</strong> unchecked. The app can process the recording offline once setup is complete.</p>
+<h2 id="install-with-a-local-ai-agent">Install with a local AI agent</h2>
+<p>Use an agent you trust that can read local files and run PowerShell commands on this PC.</p>
+<ol>
+<li>On <strong>Runtime</strong>, select your features and read the generated request. It includes the app's local folder path. Check it for personal information before sharing.</li>
+<li>Select <strong>Copy agent prompt</strong>. Paste it into your agent and send it. Copying the prompt alone does not start a download.</li>
+<li>Review the agent's plan. Check which components are missing, their sources, the download size and the destination. Approve only the changes you want. The bundled scripts use the app's own <code>.runtime</code> folder.</li>
+<li>Wait for the agent's offline verification to finish. Return to <strong>Runtime</strong>, choose <strong>Check again</strong>, then <strong>Back</strong>.</li>
+</ol>
+<p><strong>How to tell when setup is complete</strong> — Base needs the Node.js and FFmpeg rows. Add the yt-dlp row for YouTube and Bilibili, or the Python row for transcription. When those rows show <strong>Ready</strong>, you can leave any unused rows marked <strong>Missing</strong>.</p>
+<h2 id="download-a-video">Download a video</h2>
+<ol>
+<li>Copy a public link or share message for a video you have permission to save. Paste it into <strong>Shared links</strong>. For a batch, put one link or message on each line.</li>
+<li>Check <strong>Save to</strong>. Choose <strong>Change</strong> to pick a different local folder. Leave <strong>Group by platform</strong> on to keep each platform in its own subfolder.</li>
+<li>To create a transcript alongside each video, select <strong>Save transcript (.md)</strong> before starting. Leave it off for video only.</li>
+<li>Select <strong>Download</strong> or press <strong>Ctrl + Enter</strong>. Follow the results in <strong>Queue</strong>. Use <strong>Folder</strong> for one result or <strong>Open folder</strong> for the selected destination.</li>
+</ol>
+<p><strong>Image posts</strong> — The app asks about each image set separately. Check the title and count. Select <strong>Download images</strong> to save the set in order, or <strong>Skip</strong> to save none of its images. Each set has its own folder.</p>
+<p><strong>Cancel a batch</strong> — Select <strong>Cancel</strong> to stop unfinished tasks. Files already saved remain on disk.</p>
+<h2 id="transcribe-a-local-recording">Transcribe a local recording</h2>
+<ol>
+<li>Confirm that the <strong>Speech</strong> profile is installed. Choose a destination under <strong>Save to</strong> before selecting any files.</li>
+<li>Select <strong>Local files</strong> and choose one or more recordings. Common inputs include MP4, MOV, MKV, MP3, WAV and M4A. Processing starts when you confirm your selection. No link is needed.</li>
+<li>When the batch finishes, select <strong>Text</strong> on a completed item. Use <strong>Copy text</strong> for the transcript body or <strong>Folder</strong> for the Markdown file.</li>
+</ol>
+<p>The app reads the first audio track and leaves the original recording in place. For example, <code>Interview.mp4</code> produces <code>Interview_口播.md</code>. The suffix means “spoken text” and stays the same in English. You can open the file in a text editor. An identical transcript is reused. If the contents differ, the app saves another numbered copy to protect your edits.</p>
+<p>Review names, technical terms, homophones and punctuation before sharing. The output is a readable transcript without subtitle timestamps.</p>
+<h2 id="find-your-files-and-protect-your-privacy">Find your files and protect your privacy</h2>
+<ul>
+<li><strong>Videos and transcripts</strong> go to <code>Downloads</code> inside the app folder by default. Check <strong>Save to</strong> before each batch. This folder may differ from your Windows Downloads folder.</li>
+<li><strong>Components and models</strong> live in <code>.runtime</code> beside the app. Keep your own files outside this folder.</li>
+<li><strong>Language and theme</strong> are saved in <code>%LOCALAPPDATA%\VideoExtractorOpen\appearance.txt</code>. Choose the theme button beside the language switch to preview six themes.</li>
+<li><strong>Network access</strong> is used to obtain components and retrieve online media. Local speech recognition runs on your PC. You do not need to send your media, browser cookies or passwords to an agent for installation.</li>
+</ul>
+<p>Only save content when the rights holder and platform terms allow it. Access checks, private posts and platform changes can prevent downloads.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The ZIP has no app executable</td>
+<td>Check whether you downloaded the source archive. Use the Windows x64 package for a ready-to-open app.</td>
+</tr>
+<tr>
+<td>A required row says Missing, Repair or Update</td>
+<td>Select the affected feature, copy a fresh agent prompt and review the proposed changes. Then choose <strong>Check again</strong>.</td>
+</tr>
+<tr>
+<td>The video was saved but transcription failed</td>
+<td>Check the Python row and confirm the file has speech on its first audio track. Retry with <strong>Local files</strong> to avoid downloading the video again.</td>
+</tr>
+<tr>
+<td>A share link fails</td>
+<td>Try a fresh public link to a single post. If the platform asks for access or verification, stop and respect that restriction.</td>
+</tr>
+<tr>
+<td>A package fails its integrity check</td>
+<td>Stop the installation. Ask the agent to check the source and expected SHA-256 value. Keep verification enabled.</td>
+</tr>
+<tr>
+<td>Windows blocks a setup script</td>
+<td>Check the package source and follow your device administrator's policy. Do not lower system security settings.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="remove-the-runtime">Remove the runtime</h2>
+<p>Finish active tasks and close other copies of the app. Go to <strong>Runtime → Uninstall all</strong> and check the exact folder shown.</p>
+<p class="danger"><strong>Permanent removal</strong> — <strong>Permanently delete</strong> removes the entire listed <code>.runtime</code> folder, including models, cached downloads, temporary installation files and component backups. Select <strong>Cancel</strong> if you need to check its contents first.</p>
+<p>The app, preferences and files in <strong>Downloads</strong> remain. After removal, expect <strong>0 / 4 ready</strong>. You can reinstall individual features later. If removal stops, check for running tasks or unexpected files before retrying.</p>
+<p>To disable only one extension, ask your agent to preview removal of <strong>Speech</strong> or <strong>Platforms</strong> without a purge. This moves the extension into a backup and keeps its disk space in use.</p>
+<h2 id="manual-setup-without-an-agent">Manual setup without an agent</h2>
+<p>Open PowerShell in the folder containing <code>VideoExtractor.Open.exe</code>. This example installs <strong>Speech</strong>. Substitute <strong>Base</strong>, <strong>Platforms</strong> or <strong>All</strong> in every command if you chose a different profile.</p>
+<p>First, inspect the local state and preview the download.</p>
+<pre><code class="language-powershell">.\setup\check-env.ps1
+.\setup\install.ps1 -Feature Speech
+</code></pre>
+<p>Once you have reviewed the sources, size and destination, run these commands only if you approve the plan.</p>
+<pre><code class="language-powershell">.\setup\install.ps1 -Feature Speech -Approve
+.\setup\verify.ps1 -Feature Speech
+</code></pre>
+<p>Return to <strong>Runtime</strong> and select <strong>Check again</strong>. Offline verification checks the local tools. A particular online video may still be unavailable.</p>
+<p>For source builds, see <a href="README_EN.md">README_EN.md</a>. For component credits and license terms, see <a href="THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>.</p>
+
+<footer><a href="#top">Back to top ↑</a></footer></article></main></div></body></html>
