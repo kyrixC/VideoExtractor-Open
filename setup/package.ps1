@@ -14,7 +14,7 @@ $source=@(
 $binary=@('VideoExtractor.Open.exe','engine/doctor.exe','engine/download.exe')
 $dist=Join-Path $Root 'dist'
 New-LocalDirectory $dist
-$stem='VideoExtractor-Open-1.0.0'
+$stem='VideoExtractor-Open-1.0.1'
 $lines=foreach($target in 'source','windows-x64'){
     $names=$source
     if($target -eq 'windows-x64'){$names+=$binary}

@@ -2,7 +2,7 @@
 
 **批量保存视频，把视频里说的话转成可复制的口播稿。**
 
-[**下载 Windows 64 位版（v1.0.0）**](https://github.com/kyrixC/VideoExtractor-Open/releases/download/v1.0.0/VideoExtractor-Open-1.0.0-windows-x64.zip) · [查看版本与校验文件](https://github.com/kyrixC/VideoExtractor-Open/releases/latest) · [中文安装说明](docs/INSTALL.md)
+[**下载 Windows 64 位版（v1.0.1）**](https://github.com/kyrixC/VideoExtractor-Open/releases/download/v1.0.1/VideoExtractor-Open-1.0.1-windows-x64.zip) · [查看版本与校验文件](https://github.com/kyrixC/VideoExtractor-Open/releases/latest) · [中文安装说明](docs/INSTALL.md)
 
 录完一条探店视频，想把它整理成图文笔记？点「本地转写」，选中成片，转写完成后就能预览、复制整段口播。语音识别在电脑上完成，装好模型后，断网也能用。
 
@@ -30,7 +30,7 @@
 
 ### 1. 下载哪一个文件？
 
-选文件名以 `windows-x64.zip` 结尾的压缩包，例如 `VideoExtractor-Open-1.0.0-windows-x64.zip`。在 GitHub 上找发行包时，进入 **Releases（版本发布）**，展开 **Assets（发布文件）**。标有 `source` 或 `Source code` 的是源码，需要自行编译。
+选文件名以 `windows-x64.zip` 结尾的压缩包，例如 `VideoExtractor-Open-1.0.1-windows-x64.zip`。在 GitHub 上找发行包时，进入 **Releases（版本发布）**，展开 **Assets（发布文件）**。标有 `source` 或 `Source code` 的是源码，需要自行编译。
 
 右键点击压缩包，选择「全部解压」，再双击解压后文件夹里的 **`VideoExtractor.Open.exe`**。请保留同一文件夹里的其他文件。解压后双击 `使用说明.html` 也能离线查看这份说明。
 

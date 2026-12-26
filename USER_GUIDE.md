@@ -1,6 +1,6 @@
 # Video Extractor Open
 
-User guide · Version 1.0.0 · Windows x64
+User guide · Version 1.0.1 · Windows x64
 
 Save a video from a shared link or turn a local recording into a Markdown transcript. You can use the app without an AI agent after setup.
 
